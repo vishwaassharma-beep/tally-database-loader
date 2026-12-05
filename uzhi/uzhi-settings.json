@@ -1,0 +1,11 @@
+{
+  "_note": "Filled by the owner on the Tally PC. Blank = not set; the run stops and says which one is missing. The machine key is NOT here: it lives in the Windows environment variable named in machineKeyVariable.",
+  "appUrl": "",
+  "machineKeyVariable": "",
+  "company": "",
+  "fromDate": "",
+  "toDate": "",
+  "tallyServer": "",
+  "tallyPort": "",
+  "repeatEveryMinutes": ""
+}

@@ -1,0 +1,8 @@
+{
+  "_note": "Locked by owner ruling U-134 (UZHI register, 05 Dec 2026). Change only on a new ruling. These tables never leave the Tally PC; these fields are removed before export; masked fields keep only their last digits.",
+  "excludedTables": ["mst_employee", "mst_payhead", "mst_attendance_type", "trn_employee", "trn_payhead", "trn_attendance"],
+  "removedFields": { "mst_ledger": ["bank_ifsc", "bank_swift"] },
+  "maskedFields": { "mst_ledger": ["bank_account_number"] },
+  "maskKeepLastDigits": 4,
+  "maskPrefix": "XXXX"
+}

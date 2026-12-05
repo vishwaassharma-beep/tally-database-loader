@@ -10,4 +10,5 @@ error-log.txt
 *.exe
 *.duckdb
 bigquery-credentials.json
-adls-config.json
+adls-config.jsonuzhi/logs/
+uzhi/tally-export-uzhi.yaml
