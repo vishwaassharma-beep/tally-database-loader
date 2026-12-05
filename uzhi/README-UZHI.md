@@ -20,4 +20,4 @@ Rulings: UZHI register U-132a, U-134. Reads Tally only, never writes. Author's c
 Until Code adds the machine key and the `tdl:` kinds to the ingest route, the app will answer with an error and the files stay on the PC: that run still proves the Tally pull works.
 
 ## Check
-`node --test uzhi/test/` (FAKE data only).
+`node --test uzhi/test/uzhi.test.mjs` (FAKE data only).
