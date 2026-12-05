@@ -17,7 +17,7 @@ test('payroll tables never reach the export definition', () => {
   assert.ok(names.includes('mst_ledger') && names.includes('trn_voucher'));
 });
 
-test('IFSC and SWIFT are removed from the ledger definition; every table keeps its own GUID or its parent's GUID', () => {
+test('IFSC and SWIFT are removed from the ledger definition; every table keeps its own GUID or the GUID of its parent', () => {
   const out = applyRules(def, rules);
   const ledger = out.master.find((t) => t.name === 'mst_ledger');
   const f = ledger.fields.map((x) => x.name);
